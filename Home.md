@@ -2,6 +2,8 @@ Welcome to the 201911_phaser wiki!
 
 Multiple Game Pages - this loads two game pages
 
+Starts the introduction page [intro.js], which shows green background and just player sprite.  Pressing left or right arrow switches to the next game page [myGame2.js].
+
 [index.html]
 ```<!doctype html> 
 <html lang="en"> 
@@ -19,8 +21,8 @@ Multiple Game Pages - this loads two game pages
 
 <script>
 /*  global Phaser  - setup intial game display  */
-var game = new Phaser.Game(800, 600, Phaser.AUTO, '');
-var game_state = {}
+var game = new Phaser.Game(800, 600, Phaser.AUTO, '');  /*  these  */
+var game_state = {}        /*  two lines should only appear once!  */
 </script>
 <!--  load discrete game pages  -->
 <script type="text/javascript" src="intro.js"></script>
