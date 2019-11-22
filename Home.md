@@ -31,9 +31,10 @@ game.state.start('intro');
 </script>
 
 </body>
-</html>```
+</html> ```
 
 [intro.js]
+
 ```/*  global this, game, game_state, Phaser  */
 
 game_state.intro = function() {};
@@ -68,6 +69,6 @@ game_state.intro.prototype = {
 
 };
 
-game.state.add('intro', game_state.intro);```
+game.state.add('intro', game_state.intro); ```
 
 
