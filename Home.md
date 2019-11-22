@@ -33,10 +33,8 @@ game.state.start('intro');
 </body>
 </html>```
 
-[intro.js] - This is a test
-```
-
-/*  global this, game, game_state, Phaser  */
+[intro.js]
+```  /*  global this, game, game_state, Phaser  */
 
 game_state.intro = function() {};
 
