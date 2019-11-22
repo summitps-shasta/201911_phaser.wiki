@@ -1,6 +1,7 @@
 Welcome to the 201911_phaser wiki!
 
-Multiple Game Pages
+Multiple Game Pages - index.html
+* this loads two game pages
 
 ```<!doctype html> 
 <html lang="en"> 
