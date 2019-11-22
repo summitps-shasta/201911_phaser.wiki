@@ -2,7 +2,7 @@ Welcome to the 201911_phaser wiki!
 
 Multiple Game Pages
 
-'''<!doctype html> 
+```<!doctype html> 
 <html lang="en"> 
 <head> 
 	<meta charset="UTF-8" />
@@ -29,5 +29,5 @@ var game_state = {}
 game.state.start('intro');
 </script>
 
-</body>'''
-</html>
+</body>
+</html>```
