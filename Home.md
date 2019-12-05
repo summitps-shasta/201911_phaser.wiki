@@ -2,9 +2,11 @@ Welcome to the 201911_phaser wiki!
 
 Multiple Game Pages - this loads two game pages
 
+[ branch: rickatech-plat ]
+
 Starts the introduction page [intro.js], which shows green background and just player sprite.  Pressing left or right arrow switches to the next game page [myGame2.js].
 
-[index.html]
+[[index.html](https://github.com/summitps-shasta/201911_phaser/blob/rickatech-plat/myGame2/index.html)]
 ```<!doctype html> 
 <html lang="en"> 
 <head> 
@@ -20,14 +22,16 @@ Starts the introduction page [intro.js], which shows green background and just p
 <body>
 
 <script>
-/*  global Phaser  - setup intial game display  */
-var game = new Phaser.Game(800, 600, Phaser.AUTO, '');  /*  these  */
-var game_state = {}        /*  two lines should only appear once!  */
+/*  global Phaser  - setup initial game display  */
+var game = new Phaser.Game(800, 600, Phaser.AUTO, '');
+var game_state = {}
 </script>
+
 <!--  load discrete game pages  -->
 <script type="text/javascript" src="intro.js"></script>
 <script type="text/javascript" src="myGame2.js"></script>
 <script>
+
 /*  global game - start game!  */
 game.state.start('intro');
 </script>
@@ -36,7 +40,7 @@ game.state.start('intro');
 </html>
 ```
 
-[intro.js]
+[[intro.js](https://github.com/summitps-shasta/201911_phaser/blob/rickatech-plat/myGame2/intro.js)]
 ```/*  global this, game, game_state, Phaser  */
 
 game_state.intro = function() {};
