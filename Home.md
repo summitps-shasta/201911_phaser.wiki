@@ -2,7 +2,7 @@ Welcome to the 201911_phaser wiki!
 
 Multiple Game Pages - this loads two game pages
 
-[ branch: rickatech-plat ]
+branch: [rickatech-plat](https://github.com/summitps-shasta/201911_phaser/tree/rickatech-plat)
 
 Starts the introduction page [intro.js], which shows green background and just player sprite.  Pressing left or right arrow switches to the next game page [myGame2.js].
 
