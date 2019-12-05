@@ -31,7 +31,7 @@ $ ls
 ```
 
 
-## Setup github access
+## Setup Github Access
 
 [ DO THIS ONCE ONLY ]
 
