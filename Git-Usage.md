@@ -64,7 +64,8 @@ $ git branch
 
 $ git branch [username]-[project]
 
-  [ create new file set label of the current files, example: rickatech-codething ]
+  [ create new file set label of the current files,
+    example: rickatech-codething ]
 
 $ git checkout [username]-[project]
 
