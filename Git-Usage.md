@@ -55,7 +55,7 @@ Usually a project is created from an existing file set using **git clone**, if s
 
 ## Saving, Uploading, and getting a Github Link of Your Work
 
-[ DO THIS WHEN BEFORE YOUR START A NEW CHECKPOINT ]
+[ DO THIS BEFORE YOUR START A NEW CHECKPOINT ]
 
 ```
 $ git branch
@@ -70,7 +70,7 @@ $ git checkout [username]-[project]
 
   [ start tracking file edits in the new file set / branch ]
 ```
-[ DO THIS TO CHECK WHAT CHANGES HAVE BEEN MADE ]
+[ DO THIS TO CHECK WHAT CHANGES HAVE BEEN MADE, ADD/COMMIT THEM, UPLOAD THEM ]
 
 ```
 $ git status -s
