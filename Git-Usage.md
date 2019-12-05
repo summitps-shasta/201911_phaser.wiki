@@ -70,7 +70,7 @@ $ git checkout [username]-[project]
 
   [ start tracking file edits in the new file set / branch ]
 ```
-[ DO THIS TO CHECK WHAT CHANGES HAVE BEEN MADE, ADD/COMMIT THEM, UPLOAD THEM ]
+[ CHECK WHAT CHANGES HAVE BEEN MADE, ADD/COMMIT THEM, UPLOAD THEM ]
 
 ```
 $ git status -s
