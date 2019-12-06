@@ -16,6 +16,14 @@ Chromebooks typically have no easy way to access javascript console to help with
         }
     </style>
 </head>
+
+<!--  script src="https://summitps.zaptech.org/inline-console.min.js"></script  -->  [ disabled ]
+```
+
+The console can be helpful to output variables that are not directly visible in game play using the the **console.log()** function.
+
+```
+        console.log("score: " + this.game_score);
 ```
 
 ![test]( https://summitps.zaptech.org/201911_phaser/javascript_console.png)
