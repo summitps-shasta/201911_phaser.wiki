@@ -2,7 +2,7 @@ Phaser Engine
 
 Student work should be submitted as a github branch link for Remixed Game under Game Programming / Phaser Engine on Summit Platform.
 
-See Summit Platform for full detail about this Remixed Game assignment, and the checkpoints and documentation that supports learning key skills and concepts.  GitHub wiki has additional instructions for how to add / commit / push (upload) work.  The Spicy Tutorial checkpoint details shows how to add and customize most of the projects requirements.  See Mr Rick working code (github branch: rickatech-plat) for more examples on how to add new game states.
+See Summit Platform for full detail about this Remixed Game assignment, and the checkpoints and documentation that supports learning key skills and concepts.  GitHub wiki has additional instructions for how to add / commit / push (upload) work.  The Spicy Tutorial checkpoint details how to add and customize most of the projects requirements.  See Mr Rick working code (github branch: rickatech-plat) for more examples on how to add new game states.
 
 Students can are provided an AWS Cloud 9 IDE at the start of class.
 Amazon Cloud 9: https://589327994220.signin.aws.amazon.com/console
